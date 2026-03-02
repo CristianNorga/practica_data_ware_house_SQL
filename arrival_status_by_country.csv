@@ -1,0 +1,9 @@
+country,early,on_time,delayed,cancelled,no_show,delay_by_country
+France,0,3,23,0,0,9.2307692307692308
+United States,0,8,17,1,0,12.7083333333333333
+Netherlands,0,9,9,0,0,-1.1764705882352941
+Spain,1,57,67,2,1,8.5436893203883495
+Italy,1,0,0,0,0,-5.0000000000000000
+United Kingdom,0,7,11,0,0,2.8235294117647059
+Germany,0,1,0,0,0,
+Japan,0,0,0,0,0,
